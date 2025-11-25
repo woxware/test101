@@ -1,0 +1,19 @@
+{
+  "name": "starter-app",
+  "compatibility_date": "2025-04-03",
+  "main": "./worker/index.ts",
+  "assets": {
+		"directory": "dist"
+	},
+	"vars": {
+		"WOXWARE_AUTH_BASE_URL": "https://stage-id.woxware.io"
+	},
+
+  "d1_databases": [
+		{
+			"binding": "MANPOWER_SALES_QUOTATION_DB",
+			"database_id": "9b8badf7-e75c-4d84-a423-4aeec27bc21df",
+			"database_name": "manpower_sales_quotation_db"
+		}
+	]
+}
